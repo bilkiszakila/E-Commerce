@@ -172,10 +172,10 @@ function OrderDetailContent() {
   if (!order) {
     return (
       <main className="mx-auto min-h-[80dvh] max-w-lg px-4 py-12 text-center">
-        <p className="text-sm font-bold text-[#172338]">Pesanan tidak ditemukan.</p>
+        <p className="text-sm font-bold text-brand-text">Pesanan tidak ditemukan.</p>
         <Link
           href="/orders"
-          className="mt-4 inline-block rounded-xl bg-[#1842D2] px-5 py-2.5 text-xs font-bold text-white"
+          className="mt-4 inline-block rounded-xl bg-brand-primary px-5 py-2.5 text-xs font-bold text-white"
         >
           Kembali ke Pesanan Saya
         </Link>
@@ -221,11 +221,11 @@ function OrderDetailContent() {
         <Link
           href="/orders"
           aria-label="Kembali ke Pesanan Saya"
-          className="grid h-8 w-8 place-items-center rounded-lg text-[#172338] hover:bg-white"
+          className="grid h-8 w-8 place-items-center rounded-lg text-brand-text hover:bg-white"
         >
           <ChevronLeft size={20} />
         </Link>
-        <h1 className="text-base font-extrabold text-[#172338] md:text-lg">
+        <h1 className="text-base font-extrabold text-brand-text md:text-lg">
           Detail Pesanan
         </h1>
       </div>
@@ -241,10 +241,10 @@ function OrderDetailContent() {
 
         {/* Kartu Alamat Pengiriman */}
         <section className="rounded-2xl bg-white p-4 shadow-xs">
-          <p className="text-[11px] font-bold text-[#172338]">Alamat Pengiriman</p>
+          <p className="text-[11px] font-bold text-brand-text">Alamat Pengiriman</p>
           <div className="mt-2.5 flex items-center gap-2 text-xs">
-            <MapPin size={15} className="shrink-0 text-[#1842D2]" />
-            <span className="font-extrabold uppercase text-[#172338]">
+            <MapPin size={15} className="shrink-0 text-brand-primary" />
+            <span className="font-extrabold uppercase text-brand-text">
               {address.name || "Penerima"}
             </span>
             {address.phone && (
@@ -265,7 +265,7 @@ function OrderDetailContent() {
             <button
               type="button"
               onClick={() => setShowFullAddress((prev) => !prev)}
-              className="shrink-0 text-xs font-bold text-[#1842D2]"
+              className="shrink-0 text-xs font-bold text-brand-primary"
             >
               {showFullAddress ? "Tutup" : "Lihat"}
             </button>
@@ -276,7 +276,7 @@ function OrderDetailContent() {
               href={address.google_maps_url}
               target="_blank"
               rel="noreferrer"
-              className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold text-[#1842D2] hover:underline"
+              className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold text-brand-primary hover:underline"
             >
               Buka di Google Maps <ExternalLink size={12} />
             </a>
@@ -291,7 +291,7 @@ function OrderDetailContent() {
               const cleanedSpec = cleanVariants(item.variants);
               return (
                 <div key={item.id} className="flex items-start gap-3.5">
-                  <div className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-[#F1F4FD]">
+                  <div className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-brand-secondary">
                     {thumb ? (
                       <img
                         src={thumb}
@@ -299,11 +299,11 @@ function OrderDetailContent() {
                         className="h-full w-full object-cover"
                       />
                     ) : (
-                      <Package size={22} className="text-[#1842D2]/50" />
+                      <Package size={22} className="text-brand-primary/50" />
                     )}
                   </div>
                   <div className="min-w-0 flex-1">
-                    <h2 className="truncate text-sm font-bold text-[#172338]">
+                    <h2 className="truncate text-sm font-bold text-brand-text">
                       {item.name}
                     </h2>
                     {cleanedSpec && (
@@ -320,18 +320,18 @@ function OrderDetailContent() {
             })}
           </div>
 
-          <div className="mt-4 space-y-2.5 border-t border-[#C6CEDC]/50 pt-3.5 text-xs">
+          <div className="mt-4 space-y-2.5 border-t border-brand-border/50 pt-3.5 text-xs">
             <div className="flex items-center justify-between">
               <span className="text-slate-400">No. Pesanan</span>
               <button
                 type="button"
                 onClick={copyOrderId}
-                className="inline-flex items-center gap-1.5 font-extrabold text-[#172338]"
+                className="inline-flex items-center gap-1.5 font-extrabold text-brand-text"
               >
                 <span>{order.id}</span>
                 <Copy size={13} className="text-slate-500" />
                 {copied && (
-                  <span className="text-[10px] font-bold text-[#1842D2]">
+                  <span className="text-[10px] font-bold text-brand-primary">
                     Disalin
                   </span>
                 )}
@@ -342,7 +342,7 @@ function OrderDetailContent() {
               <button
                 type="button"
                 onClick={() => setShowPriceDetail((prev) => !prev)}
-                className="inline-flex items-center gap-1 text-slate-400 hover:text-[#172338]"
+                className="inline-flex items-center gap-1 text-slate-400 hover:text-brand-text"
               >
                 <span>Total Pesanan</span>
                 <ChevronDown
@@ -350,27 +350,27 @@ function OrderDetailContent() {
                   className={`transition ${showPriceDetail ? "rotate-180" : ""}`}
                 />
               </button>
-              <span className="font-extrabold text-[#1842D2]">
+              <span className="font-extrabold text-brand-primary">
                 {formatRupiah(order.total)}
               </span>
             </div>
 
             {showPriceDetail && (
-              <div className="space-y-1.5 rounded-xl bg-[#F5F5F7] p-3 text-[11px]">
+              <div className="space-y-1.5 rounded-xl bg-brand-surface p-3 text-[11px]">
                 <div className="flex justify-between text-slate-500">
                   <span>Subtotal</span>
-                  <span className="font-semibold text-[#172338]">
+                  <span className="font-semibold text-brand-text">
                     {formatRupiah(order.subtotal)}
                   </span>
                 </div>
                 <div className="flex justify-between text-slate-500">
                   <span>Ongkir</span>
-                  <span className="font-semibold text-[#172338]">
+                  <span className="font-semibold text-brand-text">
                     {formatRupiah(order.shipping)}
                   </span>
                 </div>
                 {order.discount > 0 && (
-                  <div className="flex justify-between text-[#16694D]">
+                  <div className="flex justify-between text-brand-success">
                     <span>Diskon</span>
                     <span className="font-bold">
                       -{formatRupiah(order.discount)}
@@ -382,7 +382,7 @@ function OrderDetailContent() {
 
             <div className="flex items-center justify-between">
               <span className="text-slate-400">Pengiriman</span>
-              <span className="font-bold text-[#172338]">
+              <span className="font-bold text-brand-text">
                 {order.courier || "-"}
               </span>
             </div>
@@ -394,7 +394,7 @@ function OrderDetailContent() {
           <section className="space-y-3 rounded-2xl bg-white p-4 shadow-xs">
             {designFiles.length > 0 && (
               <div>
-                <p className="text-[11px] font-bold text-[#172338]">
+                <p className="text-[11px] font-bold text-brand-text">
                   File Desain Cetak
                 </p>
                 <div className="mt-2 space-y-2">
@@ -404,7 +404,7 @@ function OrderDetailContent() {
                       href={file.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="flex items-center justify-between rounded-xl bg-[#F1F4FD] px-3.5 py-2.5 text-xs font-bold text-[#1842D2] hover:bg-blue-100"
+                      className="flex items-center justify-between rounded-xl bg-brand-secondary px-3.5 py-2.5 text-xs font-bold text-brand-primary hover:bg-blue-100"
                     >
                       <span className="inline-flex items-center gap-2 truncate">
                         <FileText size={15} className="shrink-0" />
@@ -423,18 +423,18 @@ function OrderDetailContent() {
               <div
                 className={
                   designFiles.length > 0
-                    ? "border-t border-[#C6CEDC]/50 pt-3"
+                    ? "border-t border-brand-border/50 pt-3"
                     : ""
                 }
               >
                 <div className="flex items-center justify-between">
-                  <p className="text-[11px] font-bold text-[#172338]">
+                  <p className="text-[11px] font-bold text-brand-text">
                     Bukti Pembayaran
                   </p>
                   <button
                     type="button"
                     onClick={() => setPreviewProof(true)}
-                    className="text-[11px] font-bold text-[#1842D2] hover:underline"
+                    className="text-[11px] font-bold text-brand-primary hover:underline"
                   >
                     Perbesar
                   </button>
@@ -442,7 +442,7 @@ function OrderDetailContent() {
                 <button
                   type="button"
                   onClick={() => setPreviewProof(true)}
-                  className="mt-2 block w-full overflow-hidden rounded-xl border border-[#C6CEDC]/60 bg-[#F5F5F7]"
+                  className="mt-2 block w-full overflow-hidden rounded-xl border border-brand-border/60 bg-brand-surface"
                 >
                   <img
                     src={order.payment_proof_url}
@@ -457,12 +457,12 @@ function OrderDetailContent() {
 
         {/* Kartu Ada Kendala -> Hubungi Admin */}
         <section className="rounded-2xl bg-white p-4 shadow-xs">
-          <p className="text-[11px] font-bold text-[#172338]">Ada kendala?</p>
+          <p className="text-[11px] font-bold text-brand-text">Ada kendala?</p>
           <a
             href={`https://wa.me/${waNumber}?text=${waText}`}
             target="_blank"
             rel="noreferrer"
-            className="mt-3 flex items-center gap-3 text-sm font-bold text-[#172338] hover:text-[#1842D2]"
+            className="mt-3 flex items-center gap-3 text-sm font-bold text-brand-text hover:text-brand-primary"
           >
             <MessageSquareText size={20} strokeWidth={2} />
             <span>Hubungi Admin</span>
@@ -473,7 +473,7 @@ function OrderDetailContent() {
       {/* Modal Lightbox Bukti Pembayaran */}
       {previewProof && order.payment_proof_url && (
         <div
-          className="fixed inset-0 z-[100] grid place-items-center bg-black/75 p-5"
+          className="fixed inset-0 z-100 grid place-items-center bg-black/75 p-5"
           onClick={() => setPreviewProof(false)}
         >
           <div
@@ -484,7 +484,7 @@ function OrderDetailContent() {
               type="button"
               onClick={() => setPreviewProof(false)}
               aria-label="Tutup pratinjau"
-              className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full bg-white text-[#172338] shadow-md"
+              className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full bg-white text-brand-text shadow-md"
             >
               <X size={18} />
             </button>
