@@ -114,3 +114,14 @@ button { cursor: pointer; }
 .text-amber-700 {
   color: var(--brand-danger) !important;
 }
+
+/* Sembunyikan scrollbar di Chrome, Safari, Edge, dan Opera */
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sembunyikan scrollbar di Firefox dan IE/Edge lama */
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

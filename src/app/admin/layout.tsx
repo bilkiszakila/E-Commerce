@@ -51,13 +51,16 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
   }
 
   return (
-    <div className="min-h-[calc(100vh-68px)] bg-[#f7f8fa]">
-      <header className="fixed left-0 right-0 top-0 z-[60] hidden h-[68px] items-center justify-between border-b bg-white px-6 md:flex">
-        <div className="flex items-center gap-4"><div className="text-xl font-black text-[var(--brand-primary)]">ADI<span className="ml-1 text-slate-800">CETAK</span></div><span className="border-l pl-4 font-bold text-slate-700">Admin</span></div>
+    <div className="min-h-[calc(100vh-68px)] bg-[#F8FAFC]">
+      <header className="fixed left-0 right-0 top-0 z-[60] hidden py-4 items-center justify-between border-b border-brand-primary bg-white px-6 md:flex">
+        <div className="flex items-center gap-4">
+          <img src="/images/brand-logo.svg" alt="" className="h-[48px]" />
+          
+          <span className="border-l pl-4 font-bold text-slate-700">Admin</span></div>
         <div className="flex items-center gap-3"><Link href="/" className="flex h-9 items-center gap-2 rounded-lg border px-3 text-xs font-bold"><Store size={15}/> Toko</Link><div className="grid h-9 w-9 place-items-center rounded-full bg-blue-100 text-sm font-black text-blue-700">A</div><Settings size={18}/></div>
       </header>
       <button onClick={() => setMenuOpen(true)} className="fixed left-4 top-3 z-50 md:hidden" aria-label="Buka menu admin"><Menu/></button>
-      <aside className={`fixed bottom-0 left-0 top-[68px] z-[55] w-[220px] border-r bg-white p-4 transition md:block ${menuOpen ? "block" : "hidden"}`}>
+      <aside className={`fixed bottom-0 left-0 top-[80px] z-[55] w-[220px] md:overflow-x-scroll bg-white p-4 transition md:block ${menuOpen ? "block" : "hidden"}`}>
         <button onClick={() => setMenuOpen(false)} className="absolute right-3 top-3 md:hidden"><X size={18}/></button>
         <p className="mb-2 px-3 text-[11px] font-bold text-slate-400">Umum</p>
         <nav className="space-y-1">

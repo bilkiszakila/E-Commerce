@@ -297,13 +297,13 @@ export default function AccountPage() {
               <div className="relative overflow-hidden rounded-2xl bg-[#1842D2] p-4 text-white shadow-sm">
                 {/* Watermark tangan jempol */}
                 <img
-                  src="/images/login-img.png"
+                  src="/images/pattern-card.png"
                   alt=""
                   aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-6 right-8 h-32 w-auto opacity-15 mix-blend-screen"
+                  className="pointer-events-none absolute -bottom-6 right-0 w-full opacity-15 mix-blend-screen"
                 />
                 {/* Ribbon Kuning "Baru" */}
-                <span className="absolute -left-7 top-2.5 -rotate-45 bg-[#FF7401] px-7 py-0.5 text-[9px] font-extrabold tracking-wide text-white shadow-xs">
+                <span className="absolute -left-9 top-1 -rotate-45 bg-[#FF7401] px-10 py-0.5 text-[9px] font-extrabold tracking-wide text-white shadow-xs">
                   Baru
                 </span>
 
@@ -881,14 +881,14 @@ export default function AccountPage() {
             <aside className="relative flex min-h-[460px] flex-col justify-between overflow-hidden rounded-3xl bg-[#1842D2] p-6 text-center text-white shadow-md">
               {/* Watermark Tangan Jempol */}
               <img
-                src="/images/login-img.png"
+                src="/images/pattern-card.png"
                 alt=""
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 bottom-6 mx-auto w-64 opacity-15 mix-blend-screen"
+                className="pointer-events-none absolute inset-x-0 bottom-0 mx-auto w-full opacity-25 mix-blend-screen"
               />
 
               {/* Ribbon Kuning "Baru" */}
-              <span className="absolute -left-9 top-5 -rotate-45 bg-[#FF7401] px-10 py-1 text-[11px] font-extrabold tracking-wide text-white shadow-xs">
+              <span className="absolute -left-10 top-6 -rotate-45 bg-[#FF7401] px-16 py-1 text-[11px] font-extrabold tracking-wide text-white shadow-xs">
                 Baru
               </span>
 

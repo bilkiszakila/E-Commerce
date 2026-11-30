@@ -123,10 +123,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     <StoreContext.Provider value={value}>
       {children}
       {toastProduct && (
-        <div className="fixed bottom-5 left-1/2 z-100 flex w-[calc(100%-32px)] max-w-md -translate-x-1/2 items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xl">
+        <div className="fixed top-20 md:top-28 left-1/2 z-100 flex flex-col md:flex-row w-[calc(100%-32px)] max-w-md -translate-x-1/2 items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xl">
           <div className="min-w-0">
-            <p className="text-sm font-black">Ditambahkan ke keranjang</p>
-            <p className="mt-1 truncate text-xs text-slate-500">{toastProduct}</p>
+
+            <p className="text-sm font-black text center">Ditambahkan ke keranjang</p>
+            <p className="mt-1 truncate text-xs text-center text-slate-500">{toastProduct}</p>
           </div>
           <Link href="/cart" onClick={() => setToastProduct("")} className="shrink-0 rounded-lg bg-red-500 px-3 py-2 text-xs font-bold text-white">
             Lihat Keranjang

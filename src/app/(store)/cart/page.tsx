@@ -44,7 +44,7 @@ export default function CartPage() {
             {cart.map((item) => (
               <div
                 key={item.key}
-                className="flex gap-3 rounded-xl bg-white p-3 md:p-4"
+                className="flex gap-3 rounded-xl bg-white p-2 md:p-4"
               >
                 <img
                   src={item.product.image}
@@ -76,7 +76,7 @@ export default function CartPage() {
                   )}
 
                   <div className="mt-3 flex items-end justify-between">
-                    <div className="flex items-center rounded border">
+                    <div className="flex items-center rounded border border-brand-border">
                       <button
                         onClick={() =>
                           updateQuantity(item.key, item.quantity - 1)
@@ -113,9 +113,9 @@ export default function CartPage() {
               </div>
             ))}
           </div>
-          <aside className="h-fit rounded-xl bg-white p-5">
+          <aside className="h-fit rounded-xl bg-white p-2 md:p-4">
             <h2 className="font-black">Ringkasan Belanja</h2>
-            <div className="mt-4 space-y-3 border-b pb-4 text-sm">
+            <div className="mt-4 space-y-3 border-b border-brand-border pb-4 text-sm">
               <div className="flex justify-between">
                 <span className="text-slate-500">Subtotal</span>
                 <b>{formatRupiah(cartTotal)}</b>

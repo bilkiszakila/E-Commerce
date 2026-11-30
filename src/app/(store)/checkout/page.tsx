@@ -468,14 +468,14 @@ export default function CheckoutPage() {
 
   return (
     <main className="mx-auto max-w-[1180px] px-4 py-6 md:px-5">
-      <div className="grid gap-5 lg:grid-cols-[1fr_370px]">
+      <div className="grid gap-2 md:gap-5 lg:grid-cols-[1fr_370px]">
         {/* ================= KOLOM KIRI ================= */}
-        <div className="space-y-4">
+        <div className="space-y-2 md:space-y-4">
           {/* 1. CARD ALAMAT PENGIRIMAN */}
-          <section className="rounded-2xl bg-white p-5 shadow-xs">
+          <section className="rounded-2xl bg-white p-2 md:p-4">
             <div className="flex items-start justify-between gap-4">
               <div>
-                <h2 className="text-base font-bold text-blue-200">
+                <h2 className="text-base font-black text-slate-900 ">
                   Alamat Pengiriman
                 </h2>
 
@@ -612,7 +612,7 @@ export default function CheckoutPage() {
             return (
               <section
                 key={item.key}
-                className="rounded-2xl bg-white p-5 shadow-xs"
+                className="rounded-2xl bg-white p-2 md:p-4"
               >
                 <h2 className="text-base font-black text-slate-900">
                   Pesanan {idx + 1}
@@ -682,7 +682,7 @@ export default function CheckoutPage() {
                         type="button"
                         onClick={(e) => handleRemoveItemFile(item.key, e)}
                         title="Hapus file"
-                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-slate-500 shadow-xs hover:bg-red-50 hover:text-red-500"
+                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-slate-500 hover:bg-red-50 hover:text-red-500"
                       >
                         <X size={15} />
                       </button>
@@ -724,7 +724,7 @@ export default function CheckoutPage() {
           })}
 
           {/* 3. CARD PILIHAN PENGIRIMAN (Grid 2 Kolom + Corner Ribbon Centang) */}
-          <section className="rounded-2xl bg-white p-5 shadow-xs">
+          <section className="rounded-2xl bg-white p-2 md:p-4">
             <h2 className="text-base font-black text-slate-900">
               Pilihan Pengiriman
             </h2>
@@ -775,7 +775,7 @@ export default function CheckoutPage() {
         </div>
 
         {/* ================= SIDEBAR KANAN ================= */}
-        <aside className="h-fit rounded-2xl bg-white p-5 shadow-xs">
+        <aside className="h-fit rounded-2xl bg-white p-2 md:p-4">
           {/* 1. Metode Pembayaran */}
           <div>
             <h2 className="text-base font-black text-slate-900">

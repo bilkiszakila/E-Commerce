@@ -252,7 +252,7 @@ function ProductContent() {
             </svg>
             {product.rating} · Terjual {product.sold}+ · Garansi kualitas cetak
           </p>
-          <div className="mt-4 bg-brand-surface p-4">
+          <div className="mt-4 bg-brand-secondary p-4">
             <p className="text-sm text-slate-500">Harga mulai</p>
             <p className="mt-1 text-3xl font-black text-red-500">
               {formatRupiah(
@@ -314,7 +314,7 @@ function ProductContent() {
               />
             ))}
             {product.pricingUnit === "meter" && sizeMode === "custom" && (
-              <div className="rounded-lg bg-slate-50 p-3">
+              <div className="rounded-lg bg-brand-secondary p-3">
                 <p className="mb-3 text-sm font-bold">Ukuran Custom</p>
                 <div className="grid grid-cols-2 gap-3">
                   <label className="text-xs font-bold text-slate-600">
@@ -328,7 +328,7 @@ function ProductContent() {
                           Math.max(1, Number(e.target.value) || 1),
                         )
                       }
-                      className="mt-2 h-11 w-full rounded border bg-white px-3"
+                      className="mt-2 h-11 w-full rounded border border-brand-border bg-white px-3"
                     />
                   </label>
                   <label className="text-xs font-bold text-slate-600">
@@ -340,7 +340,7 @@ function ProductContent() {
                       onChange={(e) =>
                         setCustomWidth(Math.max(1, Number(e.target.value) || 1))
                       }
-                      className="mt-2 h-11 w-full rounded border bg-white px-3"
+                      className="mt-2 h-11 w-full rounded border border-brand-border bg-white px-3"
                     />
                   </label>
                 </div>
@@ -357,7 +357,7 @@ function ProductContent() {
                   Minimal order: {product.minOrder || 1} pcs
                 </p>
               )}
-              <div className="flex w-fit items-center overflow-hidden rounded-lg border">
+              <div className="flex w-fit items-center overflow-hidden rounded-lg border border-brand-border">
                 <button
                   onClick={() =>
                     setQuantity(
@@ -385,7 +385,7 @@ function ProductContent() {
                       ),
                     )
                   }
-                  className="h-11 w-14 border-x text-center outline-none"
+                  className="h-11 w-14 border-x border-brand-border text-center outline-none"
                 />
                 <button
                   onClick={() => setQuantity(quantity + 1)}

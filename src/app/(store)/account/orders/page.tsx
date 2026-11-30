@@ -241,7 +241,7 @@ function OrdersContent() {
           Belum ada pesanan pada tab ini.
         </div>
       ) : (
-        <div className="grid gap-3.5 md:grid-cols-2">
+        <div className="grid gap-3.5">
           {visible.map((order) => {
             const badge = getStatusBadge(order.status);
             const href =
@@ -252,7 +252,7 @@ function OrdersContent() {
             return (
               <div
                 key={order.id}
-                className="relative overflow-hidden rounded-2xl bg-white p-4 shadow-xs transition hover:shadow-sm"
+                className="relative overflow-hidden rounded-2xl bg-white p-2 shadow-xs transition hover:shadow-sm"
               >
                 <span
                   className={`absolute right-0 top-0 rounded-bl-xl px-3 py-1 text-[10px] font-bold ${badge.className}`}
